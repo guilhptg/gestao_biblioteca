@@ -23,7 +23,6 @@ O objetivo deste software é fornecer uma interface fluida e intuitiva para o ge
 *   ⚙️ **Painel Administrativo:** Integração nativa com o poderoso Django Admin para gerenciamento avançado e controle de acesso em nível de sistema.
 
 ---
-
 <details>
   <summary><h2>📸 Clique para ver as capturas de tela do sistema</h2></summary>
   <br>
@@ -52,14 +51,14 @@ O objetivo deste software é fornecer uma interface fluida e intuitiva para o ge
   <p align="center">
     <img src="static/carrosel/adicionar_emprestimo.png" alt="Painel de controle de empréstimos e devoluções" width="100%">
     <br>
-    <em>Legenda: Gestão centralizada de empréstimos ativos, atrasados e histórico.</em>
+    <em>Legenda: Modal dinâmico (carregado via HTMX) para registro de novos emprestimos.</em>
   </p>
   <br>
 
   <p align="center">
     <img src="static/carrosel/usuarios.png" alt="Modal para adicionar novo livro" width="100%">
     <br>
-    <em>Legenda: Gestão centralizada de usuários cadastradis e ativos no sistema.</em>
+    <em>Legenda: Gestão centralizada de usuários cadastrados e ativos no sistema.</em>
   </p>
   <br>
 
@@ -77,7 +76,7 @@ O objetivo deste software é fornecer uma interface fluida e intuitiva para o ge
 
 Este projeto foi construído utilizando o conceito de **Hypermedia-Driven Application (HDA)**. Em vez de criar uma API REST pesada e um front-end SPA (Single Page Application) complexo, optei por uma abordagem mais pragmática e performática:
 
-*   **Back-end:** [Django](https://www.djangoproject.com/) — O framework web Python "com baterias inclusas". Escolhido pela sua segurança, ORM robusto e velocidade de desenvolvimento.
+*   **Back-end:** [Django](https://www.djangoproject.com/) — O framework web Python "com baterias inclusas". Escolhido pela sua segurança, ORM robusto e velocidade de desenvolvimento. Com documentação da modelagem das classes.
 *   **Front-end Reativo:** [HTMX](https://htmx.org/) — Permite atualizações parciais do DOM diretamente do servidor (via AJAX), garantindo a sensação de uma SPA moderna sem a complexidade de gerenciar estados no client-side com JavaScript.
 *   **Estilização:** [Tailwind CSS](https://tailwindcss.com/) — Utilizado para criar uma interface moderna, responsiva e limpa de forma utilitária.
 *   **Ícones:** [Lucide Icons](https://lucide.dev/) — Ícones consistentes e leves para melhorar a UX.
