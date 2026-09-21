@@ -51,7 +51,7 @@ O objetivo deste software é fornecer uma interface fluida e intuitiva para o ge
   <p align="center">
     <img src="static/carrosel/adicionar_emprestimo.png" alt="Painel de controle de empréstimos e devoluções" width="100%">
     <br>
-    <em>Legenda: Modal dinâmico (carregado via HTMX) para registro de novos emprestimos.</em>
+    <em>Legenda: Modal dinâmico (carregado via HTMX) para registro de novos empréstimos.</em>
   </p>
   <br>
 
