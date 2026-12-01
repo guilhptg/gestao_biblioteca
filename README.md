@@ -110,8 +110,7 @@ gestao_biblioteca/
 
 Clone o repositório
 ```
-git clone [https://github.com/SEU_USUARIO/gestao-biblioteca.git](https://github.com/SEU_USUARIO/gestao-biblioteca.git)
-cd gestao-biblioteca
+git clone https://github.com/guilhptg/gestao_biblioteca
 ```
 
 Crie e ative o ambiente virtual usando o uv
